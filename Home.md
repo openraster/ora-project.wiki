@@ -5,4 +5,4 @@ but which doesn't yet have a home in any specific repository.
 
 ## Minutes
 
-* [[2016-04-18 London, Libré Graphics Meeting “Future of OpenRaster” BoF]]
+* [[20160418 London BoF Minutes]]
